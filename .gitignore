@@ -1,0 +1,32 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# ML outputs and model weights
+runs/
+*.pt
+*.onnx
+
+# Uploaded user screenshots
+backend/uploads/enemy_bases/*
+!backend/uploads/enemy_bases/.gitkeep
+
+# Temporary files
+*.log
+.DS_Store
