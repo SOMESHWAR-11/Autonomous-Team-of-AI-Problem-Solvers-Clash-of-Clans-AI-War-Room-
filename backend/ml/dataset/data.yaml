@@ -1,0 +1,30 @@
+# Clash of Clans AI War Room - YOLO dataset
+path: .
+train: images/train
+val: images/val
+test: images/test
+
+nc: 21
+
+names:
+  0: air_bomb
+  1: air_defense
+  2: archer_tower
+  3: army_camp
+  4: barracks
+  5: bomb
+  6: builders_hut
+  7: cannon
+  8: clan_castle
+  9: elixir_collector
+  10: elixir_storage
+  11: gold_mine
+  12: gold_storage
+  13: hero_hall
+  14: laboratory
+  15: mortar
+  16: spell_factory
+  17: spring_trap
+  18: town_hall
+  19: wall
+  20: wizard_tower

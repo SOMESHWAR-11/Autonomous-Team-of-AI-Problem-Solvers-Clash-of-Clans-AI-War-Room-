@@ -34,3 +34,11 @@ backend/uploads/enemy_bases/*
 # Local data and script backups
 *.bak
 backend/data/game/*backup*.json
+
+# External datasets (keep local; do not commit downloaded dataset files)
+backend/ml/external_sources/
+
+# Raw screenshot collection (keep local)
+backend/ml/raw/base_screenshots/**/*.jpg
+backend/ml/raw/base_screenshots/**/*.jpeg
+backend/ml/raw/base_screenshots/**/*.png
