@@ -21,5 +21,9 @@
     "unverified_records_allowed": false,
     "record_source_per_entity": true
   },
-  "status": "data_collection_in_progress"
+  "status": "data_collection_in_progress",
+  "troop_data_scope": "Regular Home Village Elixir troops available at TH1-TH5",
+  "spell_data_scope": "Home Village Elixir spells available at TH1-TH5",
+  "source_policy": "Community-maintained references; cross-check against game data",
+  "verification_status": "structural_validation_pending_in_game_verification"
 }

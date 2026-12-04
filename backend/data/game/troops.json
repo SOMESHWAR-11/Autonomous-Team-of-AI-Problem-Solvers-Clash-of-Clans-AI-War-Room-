@@ -1,7 +1,316 @@
-
 {
   "category": "troops",
   "village": "home",
-  "supported_town_halls": [1, 2, 3, 4, 5],
-  "records": []
+  "town_hall_scope": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "data_status": "community_sources_pending_in_game_verification",
+  "units": {
+    "hitpoints": "HP",
+    "damage_per_second": "damage_per_second",
+    "damage_per_hit": "damage_per_attack",
+    "movement_speed": "in_game_speed_units",
+    "attack_range_tiles": "tiles",
+    "attack_speed_seconds": "seconds"
+  },
+  "records": [
+    {
+      "id": "barbarian",
+      "name": "Barbarian",
+      "unlock_town_hall": 1,
+      "barracks_level_required": 1,
+      "housing_space": 1,
+      "movement_speed": 18,
+      "attack_type": "melee",
+      "targets": "ground",
+      "attack_range_tiles": 0.4,
+      "attack_speed_seconds": 1.0,
+      "max_level_by_town_hall": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 2,
+        "5": 3
+      },
+      "levels": [
+        {
+          "level": 1,
+          "hitpoints": 45,
+          "damage_per_second": 9,
+          "damage_per_hit": 9
+        },
+        {
+          "level": 2,
+          "hitpoints": 54,
+          "damage_per_second": 12,
+          "damage_per_hit": 12
+        },
+        {
+          "level": 3,
+          "hitpoints": 65,
+          "damage_per_second": 15,
+          "damage_per_hit": 15
+        }
+      ],
+      "source_urls": [
+        "https://clashofclans.fandom.com/wiki/Barbarian",
+        "https://cocwarbase.com/troop-max-levels/",
+        "https://clashofclans.fandom.com/wiki/Troop_Movement_Speed"
+      ]
+    },
+    {
+      "id": "archer",
+      "name": "Archer",
+      "unlock_town_hall": 1,
+      "barracks_level_required": 2,
+      "housing_space": 1,
+      "movement_speed": 24,
+      "attack_type": "ranged_single_target",
+      "targets": "ground_and_air",
+      "attack_range_tiles": 3.5,
+      "attack_speed_seconds": 1.0,
+      "max_level_by_town_hall": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 2,
+        "5": 3
+      },
+      "levels": [
+        {
+          "level": 1,
+          "hitpoints": 22,
+          "damage_per_second": 8,
+          "damage_per_hit": 8
+        },
+        {
+          "level": 2,
+          "hitpoints": 26,
+          "damage_per_second": 10,
+          "damage_per_hit": 10
+        },
+        {
+          "level": 3,
+          "hitpoints": 29,
+          "damage_per_second": 13,
+          "damage_per_hit": 13
+        }
+      ],
+      "source_urls": [
+        "https://clashofclans.fandom.com/wiki/Archer",
+        "https://cocwarbase.com/troop-max-levels/",
+        "https://clashofclans.fandom.com/wiki/Troop_Movement_Speed"
+      ]
+    },
+    {
+      "id": "giant",
+      "name": "Giant",
+      "unlock_town_hall": 1,
+      "barracks_level_required": 3,
+      "housing_space": 5,
+      "movement_speed": 12,
+      "attack_type": "melee",
+      "preferred_target": "defenses",
+      "targets": "ground",
+      "attack_range_tiles": 1,
+      "attack_speed_seconds": 2.0,
+      "max_level_by_town_hall": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 2,
+        "5": 2
+      },
+      "levels": [
+        {
+          "level": 1,
+          "hitpoints": 400,
+          "damage_per_second": 12,
+          "damage_per_hit": 24
+        },
+        {
+          "level": 2,
+          "hitpoints": 500,
+          "damage_per_second": 15,
+          "damage_per_hit": 30
+        }
+      ],
+      "source_urls": [
+        "https://clashofclans.fandom.com/wiki/Giant",
+        "https://cocwarbase.com/troop-max-levels/",
+        "https://clashofclans.fandom.com/wiki/Troop_Movement_Speed"
+      ]
+    },
+    {
+      "id": "goblin",
+      "name": "Goblin",
+      "unlock_town_hall": 2,
+      "barracks_level_required": 4,
+      "housing_space": 1,
+      "movement_speed": 32,
+      "attack_type": "melee",
+      "preferred_target": "resources",
+      "targets": "ground",
+      "attack_range_tiles": 0.4,
+      "attack_speed_seconds": 1.0,
+      "max_level_by_town_hall": {
+        "1": null,
+        "2": 1,
+        "3": 2,
+        "4": 2,
+        "5": 3
+      },
+      "levels": [
+        {
+          "level": 1,
+          "hitpoints": 25,
+          "damage_per_second": 11,
+          "damage_per_hit": 11
+        },
+        {
+          "level": 2,
+          "hitpoints": 30,
+          "damage_per_second": 14,
+          "damage_per_hit": 14
+        },
+        {
+          "level": 3,
+          "hitpoints": 36,
+          "damage_per_second": 19,
+          "damage_per_hit": 19
+        }
+      ],
+      "source_urls": [
+        "https://clashofclans.fandom.com/wiki/Goblin",
+        "https://cocwarbase.com/troop-max-levels/",
+        "https://clashofclans.fandom.com/wiki/Troop_Movement_Speed"
+      ]
+    },
+    {
+      "id": "wall_breaker",
+      "name": "Wall Breaker",
+      "unlock_town_hall": 3,
+      "barracks_level_required": 5,
+      "housing_space": 2,
+      "movement_speed": 24,
+      "attack_type": "area_splash",
+      "preferred_target": "walls",
+      "targets": "ground",
+      "attack_range_tiles": 1,
+      "attack_speed_seconds": 1.0,
+      "max_level_by_town_hall": {
+        "1": null,
+        "2": null,
+        "3": 1,
+        "4": 2,
+        "5": 2
+      },
+      "levels": [
+        {
+          "level": 1,
+          "hitpoints": 20,
+          "damage_per_second": 10,
+          "damage_per_hit": 10,
+          "damage_vs_walls": 400,
+          "death_damage": 6
+        },
+        {
+          "level": 2,
+          "hitpoints": 24,
+          "damage_per_second": 20,
+          "damage_per_hit": 20,
+          "damage_vs_walls": 800,
+          "death_damage": 9
+        }
+      ],
+      "source_urls": [
+        "https://wiki.clashperk.com/troops/wall-breaker",
+        "https://cocwarbase.com/troop-max-levels/",
+        "https://clashofclans.fandom.com/wiki/Troop_Movement_Speed"
+      ]
+    },
+    {
+      "id": "balloon",
+      "name": "Balloon",
+      "unlock_town_hall": 4,
+      "barracks_level_required": 6,
+      "housing_space": 5,
+      "movement_speed": 10,
+      "attack_type": "area_splash",
+      "preferred_target": "defenses",
+      "targets": "ground",
+      "attack_range_tiles": 0.5,
+      "attack_speed_seconds": 3.0,
+      "max_level_by_town_hall": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": 1,
+        "5": 2
+      },
+      "levels": [
+        {
+          "level": 1,
+          "hitpoints": 150,
+          "damage_per_second": 25,
+          "damage_per_hit": 75,
+          "death_damage": 25
+        },
+        {
+          "level": 2,
+          "hitpoints": 180,
+          "damage_per_second": 32,
+          "damage_per_hit": 96,
+          "death_damage": 32
+        }
+      ],
+      "source_urls": [
+        "https://clashofclans.fandom.com/wiki/Balloon",
+        "https://cocwarbase.com/troop-max-levels/",
+        "https://clashofclans.fandom.com/wiki/Troop_Movement_Speed"
+      ]
+    },
+    {
+      "id": "wizard",
+      "name": "Wizard",
+      "unlock_town_hall": 5,
+      "barracks_level_required": 7,
+      "housing_space": 4,
+      "movement_speed": 16,
+      "attack_type": "area_splash",
+      "targets": "ground_and_air",
+      "attack_range_tiles": 3,
+      "attack_speed_seconds": 1.5,
+      "max_level_by_town_hall": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": 2
+      },
+      "levels": [
+        {
+          "level": 1,
+          "hitpoints": 75,
+          "damage_per_second": 50,
+          "damage_per_hit": 75
+        },
+        {
+          "level": 2,
+          "hitpoints": 90,
+          "damage_per_second": 70,
+          "damage_per_hit": 105
+        }
+      ],
+      "source_urls": [
+        "https://clashofclans.fandom.com/wiki/Wizard",
+        "https://cocwarbase.com/troop-max-levels/",
+        "https://clashofclans.fandom.com/wiki/Troop_Movement_Speed"
+      ]
+    }
+  ]
 }

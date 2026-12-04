@@ -1,6 +1,90 @@
-
 {
   "category": "town_hall_progression",
-  "supported_levels": [1, 2, 3, 4, 5],
-  "records": []
+  "village": "home",
+  "records": [
+    {
+      "town_hall_level": 1,
+      "laboratory_max_level": null,
+      "new_troops": [
+        "barbarian",
+        "archer",
+        "giant"
+      ],
+      "available_troops": [
+        "barbarian",
+        "archer",
+        "giant"
+      ],
+      "new_spells": []
+    },
+    {
+      "town_hall_level": 2,
+      "laboratory_max_level": null,
+      "new_troops": [
+        "goblin"
+      ],
+      "available_troops": [
+        "barbarian",
+        "archer",
+        "giant",
+        "goblin"
+      ],
+      "new_spells": []
+    },
+    {
+      "town_hall_level": 3,
+      "laboratory_max_level": 1,
+      "new_troops": [
+        "wall_breaker"
+      ],
+      "available_troops": [
+        "barbarian",
+        "archer",
+        "giant",
+        "goblin",
+        "wall_breaker"
+      ],
+      "new_spells": []
+    },
+    {
+      "town_hall_level": 4,
+      "laboratory_max_level": 2,
+      "new_troops": [
+        "balloon"
+      ],
+      "available_troops": [
+        "barbarian",
+        "archer",
+        "giant",
+        "goblin",
+        "wall_breaker",
+        "balloon"
+      ],
+      "new_spells": []
+    },
+    {
+      "town_hall_level": 5,
+      "laboratory_max_level": 3,
+      "new_troops": [
+        "wizard"
+      ],
+      "available_troops": [
+        "barbarian",
+        "archer",
+        "giant",
+        "goblin",
+        "wall_breaker",
+        "balloon",
+        "wizard"
+      ],
+      "new_spells": [
+        "lightning_spell"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://cocwarbase.com/troop-max-levels/",
+    "https://www.clash.ninja/guides/max-levels-for-each-th",
+    "https://clashofclans.fandom.com/wiki/Spell_Factory"
+  ]
 }

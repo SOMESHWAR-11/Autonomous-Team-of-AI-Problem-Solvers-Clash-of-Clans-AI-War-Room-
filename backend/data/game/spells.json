@@ -1,7 +1,44 @@
-
 {
   "category": "spells",
   "village": "home",
-  "supported_town_halls": [1, 2, 3, 4, 5],
-  "records": []
+  "town_hall_scope": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "records": [
+    {
+      "id": "lightning_spell",
+      "name": "Lightning Spell",
+      "spell_type": "elixir",
+      "unlock_town_hall": 5,
+      "spell_factory_level_required": 1,
+      "housing_space": 1,
+      "radius_tiles": 2,
+      "effect": {
+        "type": "area_damage_and_stun",
+        "stun_duration_seconds": 0.1
+      },
+      "levels": [
+        {
+          "level": 1,
+          "damage": 150
+        }
+      ],
+      "max_level_by_town_hall": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "source_urls": [
+        "https://wiki.clashperk.com/spells/lightning-spell",
+        "https://cocwiki.com/spells/lightning-spell"
+      ],
+      "verification_status": "level_1_data_sourced_max_th5_cap_pending"
+    }
+  ]
 }

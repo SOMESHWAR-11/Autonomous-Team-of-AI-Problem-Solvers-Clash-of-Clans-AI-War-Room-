@@ -17,6 +17,51 @@
       "source": {
         "url": "https://wiki.clashperk.com/other/town-hall",
         "verification_status": "source_checked"
+      },
+      "levels": [
+        {
+          "level": 1,
+          "town_hall_required": 1,
+          "hitpoints": 400
+        },
+        {
+          "level": 2,
+          "town_hall_required": 2,
+          "hitpoints": 800
+        },
+        {
+          "level": 3,
+          "town_hall_required": 3,
+          "hitpoints": 1600
+        },
+        {
+          "level": 4,
+          "town_hall_required": 4,
+          "hitpoints": 2000
+        },
+        {
+          "level": 5,
+          "town_hall_required": 5,
+          "hitpoints": 2400
+        }
+      ],
+      "max_level_by_town_hall": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      },
+      "data_source": {
+        "url": "https://cocwiki.com/buildings/town-hall",
+        "verification_status": "community_reference"
+      },
+      "combat_profile": {
+        "is_defensive": false,
+        "damage_type": null,
+        "targets_ground": null,
+        "targets_air": null,
+        "range_tiles": null
       }
     },
     {
@@ -188,7 +233,7 @@
       "unlocked_at_town_hall": 4,
       "levels": [
         {
-            "level": 1,
+          "level": 1,
           "town_hall_required": 4,
           "hitpoints": 800,
           "damage_per_second": 80,
@@ -220,7 +265,7 @@
         "url": "https://keepwatch.gg/",
         "verification_status": "source_checked"
       }
-      },
+    },
     {
       "id": "wizard_tower",
       "name": "Wizard Tower",
@@ -262,6 +307,76 @@
       "source": {
         "url": "https://keepwatch.gg/th/1",
         "verification_status": "source_checked"
+      },
+      "levels": [
+        {
+          "level": 1,
+          "town_hall_required": 1,
+          "hitpoints": 75
+        },
+        {
+          "level": 2,
+          "town_hall_required": 1,
+          "hitpoints": 150
+        },
+        {
+          "level": 3,
+          "town_hall_required": 2,
+          "hitpoints": 300
+        },
+        {
+          "level": 4,
+          "town_hall_required": 2,
+          "hitpoints": 400
+        },
+        {
+          "level": 5,
+          "town_hall_required": 3,
+          "hitpoints": 500
+        },
+        {
+          "level": 6,
+          "town_hall_required": 3,
+          "hitpoints": 550
+        },
+        {
+          "level": 7,
+          "town_hall_required": 4,
+          "hitpoints": 600
+        },
+        {
+          "level": 8,
+          "town_hall_required": 4,
+          "hitpoints": 660
+        },
+        {
+          "level": 9,
+          "town_hall_required": 5,
+          "hitpoints": 720
+        },
+        {
+          "level": 10,
+          "town_hall_required": 5,
+          "hitpoints": 780
+        }
+      ],
+      "max_level_by_town_hall": {
+        "1": 2,
+        "2": 4,
+        "3": 6,
+        "4": 8,
+        "5": 10
+      },
+      "data_source": {
+        "url": "https://cocwiki.com/buildings/gold-mine",
+        "verification_status": "community_reference"
+      },
+      "combat_profile": {
+        "is_defensive": false,
+        "damage_type": null,
+        "targets_ground": null,
+        "targets_air": null,
+        "range_tiles": null
       }
     },
     {
@@ -272,6 +387,24 @@
       "source": {
         "url": "https://keepwatch.gg/th/1",
         "verification_status": "source_checked"
+      },
+      "max_level_by_town_hall": {
+        "1": 2,
+        "2": 4,
+        "3": 6,
+        "4": 8,
+        "5": 10
+      },
+      "data_source": {
+        "url": "https://cocwiki.com/buildings/elixir-collector",
+        "verification_status": "pending_level_statistics"
+      },
+      "combat_profile": {
+        "is_defensive": false,
+        "damage_type": null,
+        "targets_ground": null,
+        "targets_air": null,
+        "range_tiles": null
       }
     },
     {
@@ -282,6 +415,71 @@
       "source": {
         "url": "https://keepwatch.gg/th/1",
         "verification_status": "source_checked"
+      },
+      "levels": [
+        {
+          "level": 1,
+          "town_hall_required": 1,
+          "hitpoints": 150
+        },
+        {
+          "level": 2,
+          "town_hall_required": 2,
+          "hitpoints": 300
+        },
+        {
+          "level": 3,
+          "town_hall_required": 2,
+          "hitpoints": 450
+        },
+        {
+          "level": 4,
+          "town_hall_required": 3,
+          "hitpoints": 600
+        },
+        {
+          "level": 5,
+          "town_hall_required": 3,
+          "hitpoints": 800
+        },
+        {
+          "level": 6,
+          "town_hall_required": 3,
+          "hitpoints": 1000
+        },
+        {
+          "level": 7,
+          "town_hall_required": 4,
+          "hitpoints": 1250
+        },
+        {
+          "level": 8,
+          "town_hall_required": 4,
+          "hitpoints": 1500
+        },
+        {
+          "level": 9,
+          "town_hall_required": 5,
+          "hitpoints": 1700
+        }
+      ],
+      "max_level_by_town_hall": {
+        "1": 1,
+        "2": 3,
+        "3": 6,
+        "4": 8,
+        "5": 9
+      },
+      "data_source": {
+        "url": "https://cocwiki.com/buildings/gold-storage",
+        "verification_status": "community_reference"
+      },
+      "combat_profile": {
+        "is_defensive": false,
+        "damage_type": null,
+        "targets_ground": null,
+        "targets_air": null,
+        "range_tiles": null
       }
     },
     {
@@ -292,6 +490,24 @@
       "source": {
         "url": "https://keepwatch.gg/th/1",
         "verification_status": "source_checked"
+      },
+      "max_level_by_town_hall": {
+        "1": 1,
+        "2": 3,
+        "3": 6,
+        "4": 8,
+        "5": 9
+      },
+      "data_source": {
+        "url": "https://cocwiki.com/buildings/elixir-storage",
+        "verification_status": "pending_level_statistics"
+      },
+      "combat_profile": {
+        "is_defensive": false,
+        "damage_type": null,
+        "targets_ground": null,
+        "targets_air": null,
+        "range_tiles": null
       }
     },
     {
@@ -302,6 +518,51 @@
       "source": {
         "url": "https://keepwatch.gg/th/1",
         "verification_status": "source_checked"
+      },
+      "levels": [
+        {
+          "level": 1,
+          "town_hall_required": 1,
+          "hitpoints": 100
+        },
+        {
+          "level": 2,
+          "town_hall_required": 2,
+          "hitpoints": 150
+        },
+        {
+          "level": 3,
+          "town_hall_required": 3,
+          "hitpoints": 200
+        },
+        {
+          "level": 4,
+          "town_hall_required": 4,
+          "hitpoints": 250
+        },
+        {
+          "level": 5,
+          "town_hall_required": 5,
+          "hitpoints": 300
+        }
+      ],
+      "max_level_by_town_hall": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      },
+      "data_source": {
+        "url": "https://cocwiki.com/buildings/army-camp",
+        "verification_status": "community_reference"
+      },
+      "combat_profile": {
+        "is_defensive": false,
+        "damage_type": null,
+        "targets_ground": null,
+        "targets_air": null,
+        "range_tiles": null
       }
     },
     {
@@ -312,6 +573,61 @@
       "source": {
         "url": "https://keepwatch.gg/th/1",
         "verification_status": "source_checked"
+      },
+      "levels": [
+        {
+          "level": 1,
+          "town_hall_required": 1,
+          "hitpoints": 100
+        },
+        {
+          "level": 2,
+          "town_hall_required": 1,
+          "hitpoints": 200
+        },
+        {
+          "level": 3,
+          "town_hall_required": 1,
+          "hitpoints": 250
+        },
+        {
+          "level": 4,
+          "town_hall_required": 2,
+          "hitpoints": 300
+        },
+        {
+          "level": 5,
+          "town_hall_required": 3,
+          "hitpoints": 360
+        },
+        {
+          "level": 6,
+          "town_hall_required": 4,
+          "hitpoints": 420
+        },
+        {
+          "level": 7,
+          "town_hall_required": 5,
+          "hitpoints": 500
+        }
+      ],
+      "max_level_by_town_hall": {
+        "1": 3,
+        "2": 4,
+        "3": 5,
+        "4": 6,
+        "5": 7
+      },
+      "data_source": {
+        "url": "https://cocwiki.com/buildings/barracks",
+        "verification_status": "community_reference"
+      },
+      "combat_profile": {
+        "is_defensive": false,
+        "damage_type": null,
+        "targets_ground": null,
+        "targets_air": null,
+        "range_tiles": null
       }
     },
     {
@@ -322,6 +638,41 @@
       "source": {
         "url": "https://keepwatch.gg/",
         "verification_status": "source_checked"
+      },
+      "levels": [
+        {
+          "level": 1,
+          "town_hall_required": 3,
+          "hitpoints": 500
+        },
+        {
+          "level": 2,
+          "town_hall_required": 4,
+          "hitpoints": 550
+        },
+        {
+          "level": 3,
+          "town_hall_required": 5,
+          "hitpoints": 600
+        }
+      ],
+      "max_level_by_town_hall": {
+        "1": null,
+        "2": null,
+        "3": 1,
+        "4": 2,
+        "5": 3
+      },
+      "data_source": {
+        "url": "https://cocwiki.com/buildings/laboratory",
+        "verification_status": "community_reference"
+      },
+      "combat_profile": {
+        "is_defensive": false,
+        "damage_type": null,
+        "targets_ground": null,
+        "targets_air": null,
+        "range_tiles": null
       }
     },
     {
@@ -332,6 +683,24 @@
       "source": {
         "url": "https://keepwatch.gg/",
         "verification_status": "source_checked"
+      },
+      "max_level_by_town_hall": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": 1
+      },
+      "data_source": {
+        "url": "https://cocwiki.com/buildings/spell-factory",
+        "verification_status": "pending_level_statistics"
+      },
+      "combat_profile": {
+        "is_defensive": false,
+        "damage_type": null,
+        "targets_ground": null,
+        "targets_air": null,
+        "range_tiles": null
       }
     },
     {
@@ -352,6 +721,51 @@
       "source": {
         "url": "https://keepwatch.gg/",
         "verification_status": "source_checked"
+      },
+      "levels": [
+        {
+          "level": 1,
+          "town_hall_required": 2,
+          "hitpoints": 100
+        },
+        {
+          "level": 2,
+          "town_hall_required": 2,
+          "hitpoints": 200
+        },
+        {
+          "level": 3,
+          "town_hall_required": 3,
+          "hitpoints": 400
+        },
+        {
+          "level": 4,
+          "town_hall_required": 4,
+          "hitpoints": 800
+        },
+        {
+          "level": 5,
+          "town_hall_required": 5,
+          "hitpoints": 1200
+        }
+      ],
+      "max_level_by_town_hall": {
+        "1": null,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      },
+      "data_source": {
+        "url": "https://cocwiki.com/buildings/wall",
+        "verification_status": "community_reference"
+      },
+      "combat_profile": {
+        "is_defensive": false,
+        "damage_type": null,
+        "targets_ground": null,
+        "targets_air": null,
+        "range_tiles": null
       }
     },
     {
@@ -362,6 +776,35 @@
       "source": {
         "url": "https://playtested.guide/clash-of-clans/guides/th1-6-upgrade-guide/",
         "verification_status": "source_checked"
+      },
+      "levels": [
+        {
+          "level": 1,
+          "town_hall_required": 3,
+          "damage": 20
+        },
+        {
+          "level": 2,
+          "town_hall_required": 3,
+          "damage": 24
+        },
+        {
+          "level": 3,
+          "town_hall_required": 5,
+          "damage": 29
+        }
+      ],
+      "combat_profile": {
+        "is_defensive": false,
+        "damage_type": "area_splash",
+        "targets_ground": true,
+        "targets_air": false,
+        "trigger_radius_tiles": 1.5,
+        "damage_radius_tiles": 3
+      },
+      "data_source": {
+        "url": "https://cocwiki.com/buildings/bomb",
+        "verification_status": "community_reference"
       }
     },
     {
