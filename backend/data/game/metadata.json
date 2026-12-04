@@ -1,0 +1,25 @@
+
+{
+  "dataset_name": "Clash of Clans Game Knowledge Database",
+  "dataset_version": "1.0.0",
+  "game": "Clash of Clans",
+  "village": "Home Village",
+  "supported_town_halls": [1, 2, 3, 4, 5],
+  "game_data_reference_date": "2026-11-21",
+  "created_date": "2026-12-04",
+  "primary_source": {
+    "name": "ClashPerk Clash of Clans Wiki",
+    "url": "https://wiki.clashperk.com/",
+    "data_basis": "Game files"
+  },
+  "extraction_reference": {
+    "name": "Xayz-X ClashOfClans",
+    "url": "https://github.com/Xayz-X/ClashOfClans"
+  },
+  "verification_policy": {
+    "unknown_values": null,
+    "unverified_records_allowed": false,
+    "record_source_per_entity": true
+  },
+  "status": "data_collection_in_progress"
+}
