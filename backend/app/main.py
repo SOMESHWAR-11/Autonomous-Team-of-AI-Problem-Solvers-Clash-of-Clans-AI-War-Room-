@@ -1,22 +1,29 @@
 
 from fastapi import FastAPI
+from app.config import settings
+from app.api.routes import router
 
 app = FastAPI(
-    title="Clash of Clans AI War Room",
-    description="Multi-agent AI system for enemy base analysis and attack strategy recommendations.",
-    version="0.1.0"
+    title=settings.PROJECT_NAME,
+    version=settings.PROJECT_VERSION,
+    description=(
+        "Multi-agent AI system for Clash of Clans "
+        "enemy base analysis and attack strategy recommendations."
+    ),
+    debug=settings.DEBUG
+)
+
+app.include_router(
+    router,
+    prefix=settings.API_PREFIX,
+    tags=["War Room API"]
 )
 
 
 @app.get("/")
 def home():
     return {
-        "project": "Clash of Clans AI War Room",
+        "project": settings.PROJECT_NAME,
         "status": "Backend initialized",
-        "supported_town_halls": [1, 2, 3, 4, 5]
+        "documentation": "/docs"
     }
-
-
-@app.get("/health")
-def health():
-    return {"status": "healthy"}
