@@ -3,5 +3,216 @@
   "category": "buildings",
   "village": "home",
   "supported_town_halls": [1, 2, 3, 4, 5],
-  "records": []
+  "records": [
+    {
+      "id": "town_hall",
+      "name": "Town Hall",
+      "category": "other",
+      "unlocked_at_town_hall": 1,
+      "source": {
+        "url": "https://wiki.clashperk.com/other/town-hall",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "cannon",
+      "name": "Cannon",
+      "category": "defense",
+      "unlocked_at_town_hall": 1,
+      "source": {
+        "url": "https://keepwatch.gg/th/1",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "archer_tower",
+      "name": "Archer Tower",
+      "category": "defense",
+      "unlocked_at_town_hall": 2,
+      "source": {
+        "url": "https://keepwatch.gg/",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "mortar",
+      "name": "Mortar",
+      "category": "defense",
+      "unlocked_at_town_hall": 3,
+      "source": {
+        "url": "https://keepwatch.gg/",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "air_defense",
+      "name": "Air Defense",
+      "category": "defense",
+      "unlocked_at_town_hall": 4,
+      "source": {
+        "url": "https://keepwatch.gg/",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "wizard_tower",
+      "name": "Wizard Tower",
+      "category": "defense",
+      "unlocked_at_town_hall": 5,
+      "source": {
+        "url": "https://keepwatch.gg/",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "gold_mine",
+      "name": "Gold Mine",
+      "category": "resource",
+      "unlocked_at_town_hall": 1,
+      "source": {
+        "url": "https://keepwatch.gg/th/1",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "elixir_collector",
+      "name": "Elixir Collector",
+      "category": "resource",
+      "unlocked_at_town_hall": 1,
+      "source": {
+        "url": "https://keepwatch.gg/th/1",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "gold_storage",
+      "name": "Gold Storage",
+      "category": "resource",
+      "unlocked_at_town_hall": 1,
+      "source": {
+        "url": "https://keepwatch.gg/th/1",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "elixir_storage",
+      "name": "Elixir Storage",
+      "category": "resource",
+      "unlocked_at_town_hall": 1,
+      "source": {
+        "url": "https://keepwatch.gg/th/1",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "army_camp",
+      "name": "Army Camp",
+      "category": "army",
+      "unlocked_at_town_hall": 1,
+      "source": {
+        "url": "https://keepwatch.gg/th/1",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "barracks",
+      "name": "Barracks",
+      "category": "army",
+      "unlocked_at_town_hall": 1,
+      "source": {
+        "url": "https://keepwatch.gg/th/1",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "laboratory",
+      "name": "Laboratory",
+      "category": "army",
+      "unlocked_at_town_hall": 3,
+      "source": {
+        "url": "https://keepwatch.gg/",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "spell_factory",
+      "name": "Spell Factory",
+      "category": "army",
+      "unlocked_at_town_hall": 5,
+      "source": {
+        "url": "https://keepwatch.gg/",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "builders_hut",
+      "name": "Builder's Hut",
+      "category": "other",
+      "unlocked_at_town_hall": 1,
+      "source": {
+        "url": "https://keepwatch.gg/th/1",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "wall",
+      "name": "Wall",
+      "category": "wall",
+      "unlocked_at_town_hall": 2,
+      "source": {
+        "url": "https://keepwatch.gg/",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "bomb",
+      "name": "Bomb",
+      "category": "trap",
+      "unlocked_at_town_hall": 3,
+      "source": {
+        "url": "https://playtested.guide/clash-of-clans/guides/th1-6-upgrade-guide/",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "spring_trap",
+      "name": "Spring Trap",
+      "category": "trap",
+      "unlocked_at_town_hall": 4,
+      "source": {
+        "url": "https://keepwatch.gg/",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "hero_hall",
+      "name": "Hero Hall",
+      "category": "army",
+      "unlocked_at_town_hall": 4,
+      "source": {
+        "url": "https://keepwatch.gg/",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "air_bomb",
+      "name": "Air Bomb",
+      "category": "trap",
+      "unlocked_at_town_hall": 5,
+      "source": {
+        "url": "https://keepwatch.gg/",
+        "verification_status": "source_checked"
+      }
+    },
+    {
+      "id": "clan_castle",
+      "name": "Clan Castle",
+      "category": "army",
+      "unlocked_at_town_hall": null,
+      "source": {
+        "url": "https://keepwatch.gg/",
+        "verification_status": "disputed"
+      }
+    }
+  ]
 }
