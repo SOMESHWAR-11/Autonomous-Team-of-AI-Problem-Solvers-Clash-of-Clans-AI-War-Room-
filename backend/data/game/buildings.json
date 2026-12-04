@@ -1,8 +1,13 @@
-
 {
   "category": "buildings",
   "village": "home",
-  "supported_town_halls": [1, 2, 3, 4, 5],
+  "supported_town_halls": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
   "records": [
     {
       "id": "town_hall",
@@ -19,6 +24,57 @@
       "name": "Cannon",
       "category": "defense",
       "unlocked_at_town_hall": 1,
+      "levels": [
+        {
+          "level": 1,
+          "town_hall_required": 1,
+          "hitpoints": 300,
+          "damage_per_second": 7,
+          "damage_per_hit": 5.6
+        },
+        {
+          "level": 2,
+          "town_hall_required": 2,
+          "hitpoints": 360,
+          "damage_per_second": 10,
+          "damage_per_hit": 8
+        },
+        {
+          "level": 3,
+          "town_hall_required": 2,
+          "hitpoints": 420,
+          "damage_per_second": 13,
+          "damage_per_hit": 10.4
+        },
+        {
+          "level": 4,
+          "town_hall_required": 3,
+          "hitpoints": 500,
+          "damage_per_second": 17,
+          "damage_per_hit": 13.6
+        },
+        {
+          "level": 5,
+          "town_hall_required": 4,
+          "hitpoints": 600,
+          "damage_per_second": 23,
+          "damage_per_hit": 18.4
+        },
+        {
+          "level": 6,
+          "town_hall_required": 5,
+          "hitpoints": 660,
+          "damage_per_second": 30,
+          "damage_per_hit": 24
+        }
+      ],
+      "combat_profile": {
+        "range_tiles": 9,
+        "damage_type": "single_target",
+        "targets_ground": true,
+        "targets_air": false,
+        "attack_speed_seconds": 0.8
+      },
       "source": {
         "url": "https://keepwatch.gg/th/1",
         "verification_status": "source_checked"
@@ -29,6 +85,57 @@
       "name": "Archer Tower",
       "category": "defense",
       "unlocked_at_town_hall": 2,
+      "levels": [
+        {
+          "level": 1,
+          "town_hall_required": 2,
+          "hitpoints": 380,
+          "damage_per_second": 11,
+          "damage_per_hit": 5.5
+        },
+        {
+          "level": 2,
+          "town_hall_required": 2,
+          "hitpoints": 420,
+          "damage_per_second": 15,
+          "damage_per_hit": 7.5
+        },
+        {
+          "level": 3,
+          "town_hall_required": 3,
+          "hitpoints": 460,
+          "damage_per_second": 19,
+          "damage_per_hit": 9.5
+        },
+        {
+          "level": 4,
+          "town_hall_required": 4,
+          "hitpoints": 500,
+          "damage_per_second": 25,
+          "damage_per_hit": 12.5
+        },
+        {
+          "level": 5,
+          "town_hall_required": 5,
+          "hitpoints": 540,
+          "damage_per_second": 30,
+          "damage_per_hit": 15
+        },
+        {
+          "level": 6,
+          "town_hall_required": 5,
+          "hitpoints": 580,
+          "damage_per_second": 35,
+          "damage_per_hit": 17.5
+        }
+      ],
+      "combat_profile": {
+        "range_tiles": 10,
+        "damage_type": "single_target",
+        "targets_ground": true,
+        "targets_air": true,
+        "attack_speed_seconds": 0.5
+      },
       "source": {
         "url": "https://keepwatch.gg/",
         "verification_status": "source_checked"
@@ -39,6 +146,36 @@
       "name": "Mortar",
       "category": "defense",
       "unlocked_at_town_hall": 3,
+      "levels": [
+        {
+          "level": 1,
+          "town_hall_required": 3,
+          "hitpoints": 400,
+          "damage_per_second": 4,
+          "damage_per_hit": 20
+        },
+        {
+          "level": 2,
+          "town_hall_required": 4,
+          "hitpoints": 450,
+          "damage_per_second": 5,
+          "damage_per_hit": 25
+        },
+        {
+          "level": 3,
+          "town_hall_required": 5,
+          "hitpoints": 500,
+          "damage_per_second": 6,
+          "damage_per_hit": 30
+        }
+      ],
+      "combat_profile": {
+        "range_tiles": 11,
+        "damage_type": "area_splash",
+        "targets_ground": true,
+        "targets_air": false,
+        "attack_speed_seconds": 5.0
+      },
       "source": {
         "url": "https://keepwatch.gg/",
         "verification_status": "source_checked"
@@ -49,16 +186,69 @@
       "name": "Air Defense",
       "category": "defense",
       "unlocked_at_town_hall": 4,
+      "levels": [
+        {
+            "level": 1,
+          "town_hall_required": 4,
+          "hitpoints": 800,
+          "damage_per_second": 80,
+          "damage_per_hit": 80
+        },
+        {
+          "level": 2,
+          "town_hall_required": 4,
+          "hitpoints": 850,
+          "damage_per_second": 110,
+          "damage_per_hit": 110
+        },
+        {
+          "level": 3,
+          "town_hall_required": 5,
+          "hitpoints": 900,
+          "damage_per_second": 140,
+          "damage_per_hit": 140
+        }
+      ],
+      "combat_profile": {
+        "range_tiles": 10,
+        "damage_type": "single_target",
+        "targets_ground": false,
+        "targets_air": true,
+        "attack_speed_seconds": 1.0
+      },
       "source": {
         "url": "https://keepwatch.gg/",
         "verification_status": "source_checked"
       }
-    },
+      },
     {
       "id": "wizard_tower",
       "name": "Wizard Tower",
       "category": "defense",
       "unlocked_at_town_hall": 5,
+      "levels": [
+        {
+          "level": 1,
+          "town_hall_required": 5,
+          "hitpoints": 620,
+          "damage_per_second": 11,
+          "damage_per_hit": 14.3
+        },
+        {
+          "level": 2,
+          "town_hall_required": 5,
+          "hitpoints": 650,
+          "damage_per_second": 13,
+          "damage_per_hit": 16.9
+        }
+      ],
+      "combat_profile": {
+        "range_tiles": 7,
+        "damage_type": "area_splash",
+        "targets_ground": true,
+        "targets_air": true,
+        "attack_speed_seconds": 1.3
+      },
       "source": {
         "url": "https://keepwatch.gg/",
         "verification_status": "source_checked"

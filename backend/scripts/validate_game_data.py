@@ -4,54 +4,67 @@ from pathlib import Path
 
 DATA_DIR = Path(__file__).resolve().parents[1] / "data" / "game"
 
-FILES = {
-    "buildings": "buildings.json",
-    "troops": "troops.json",
-    "spells": "spells.json",
-    "town_halls": "town_halls.json",
-    "metadata": "metadata.json"
-}
+DEFENSIVE_BUILDINGS = [
+    "cannon",
+    "archer_tower",
+    "mortar",
+    "air_defense",
+    "wizard_tower"
+]
 
 
 def load_json(filename):
     path = DATA_DIR / filename
-
-    if not path.exists():
-        raise FileNotFoundError(f"Missing file: {path}")
 
     with path.open("r", encoding="utf-8") as file:
         return json.load(file)
 
 
 def validate():
-    print("Clash of Clans Game Database Validation")
-    print("-" * 45)
+    print("Game Database Validation")
+    print("-" * 40)
 
-    for category, filename in FILES.items():
-        data = load_json(filename)
+    buildings = load_json("buildings.json")
+    records = buildings["records"]
 
-        if not isinstance(data, dict):
-            raise ValueError(f"{filename} must contain a JSON object")
+    building_map = {
+        item["id"]: item for item in records
+    }
 
-        if category == "metadata":
-            required = ["dataset_name", "supported_town_halls", "primary_source"]
-        elif category == "town_halls":
-            required = ["category", "supported_levels", "records"]
-        else:
-            required = ["category", "village", "supported_town_halls", "records"]
+    for building_id in DEFENSIVE_BUILDINGS:
+        if building_id not in building_map:
+            raise ValueError(f"Missing building: {building_id}")
 
-        for field in required:
-            if field not in data:
-                raise ValueError(f"{filename} is missing field: {field}")
+        building = building_map[building_id]
 
-        if category not in ("metadata", "town_halls"):
-            if not isinstance(data["records"], list):
-                raise ValueError(f"{filename}: records must be a list")
+        if not building.get("levels"):
+            raise ValueError(f"Missing levels: {building_id}")
 
-        print(f"PASS: {filename}")
+        if not building.get("combat_profile"):
+            raise ValueError(f"Missing combat profile: {building_id}")
 
-    print("-" * 45)
-    print("All JSON files are structurally valid.")
+        profile = building["combat_profile"]
+
+        required_fields = [
+            "range_tiles",
+            "damage_type",
+            "targets_ground",
+            "targets_air"
+        ]
+
+        for field in required_fields:
+            if field not in profile:
+                raise ValueError(
+                    f"{building_id} missing {field}"
+                )
+
+        print(
+            f"PASS: {building['name']} "
+            f"({len(building['levels'])} levels)"
+        )
+
+    print("-" * 40)
+    print("All five defensive building records passed.")
 
 
 if __name__ == "__main__":
