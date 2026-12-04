@@ -1,71 +1,137 @@
-
+﻿from pathlib import Path
 import json
-from pathlib import Path
+import shutil
+import sys
 
-DATA_DIR = Path(__file__).resolve().parents[1] / "data" / "game"
+ROOT = Path(__file__).resolve().parents[1]
+DATA_FILE = ROOT / "data" / "game" / "buildings.json"
 
-DEFENSIVE_BUILDINGS = [
-    "cannon",
-    "archer_tower",
-    "mortar",
-    "air_defense",
-    "wizard_tower"
-]
+BACKUP = Path(__file__).with_name("validate_game_data.py.bak")
 
+EXPECTED_COUNT = 21
+TOWN_HALLS = ["1", "2", "3", "4", "5"]
 
-def load_json(filename):
-    path = DATA_DIR / filename
+errors = []
 
-    with path.open("r", encoding="utf-8") as file:
-        return json.load(file)
+def error(message):
+    errors.append(message)
+    print("FAIL:", message)
 
+def main():
+    if not DATA_FILE.exists():
+        print("FAIL: buildings.json not found")
+        return 1
 
-def validate():
-    print("Game Database Validation")
-    print("-" * 40)
+    try:
+        data = json.loads(DATA_FILE.read_text(encoding="utf-8-sig"))
+    except Exception as exc:
+        print("FAIL: Invalid JSON:", exc)
+        return 1
 
-    buildings = load_json("buildings.json")
-    records = buildings["records"]
+    records = data.get("records", [])
 
-    building_map = {
-        item["id"]: item for item in records
-    }
+    print("COMPLETE BUILDING DATABASE VALIDATION")
+    print("=" * 55)
 
-    for building_id in DEFENSIVE_BUILDINGS:
-        if building_id not in building_map:
-            raise ValueError(f"Missing building: {building_id}")
+    if len(records) != EXPECTED_COUNT:
+        error(f"Expected {EXPECTED_COUNT} records, found {len(records)}")
 
-        building = building_map[building_id]
+    ids = [item.get("id") for item in records]
 
-        if not building.get("levels"):
-            raise ValueError(f"Missing levels: {building_id}")
+    if len(ids) != len(set(ids)):
+        error("Duplicate building IDs found")
 
-        if not building.get("combat_profile"):
-            raise ValueError(f"Missing combat profile: {building_id}")
+    for item in records:
+        building_id = item.get("id", "UNKNOWN")
+        name = item.get("name", building_id)
+        category = item.get("category")
 
-        profile = building["combat_profile"]
+        try:
+            if not item.get("source", {}).get("url"):
+                error(f"{building_id}: Missing source URL")
 
-        required_fields = [
-            "range_tiles",
-            "damage_type",
-            "targets_ground",
-            "targets_air"
-        ]
+            unlock = item.get("unlocked_at_town_hall")
 
-        for field in required_fields:
-            if field not in profile:
-                raise ValueError(
-                    f"{building_id} missing {field}"
+            if not isinstance(unlock, int) or unlock not in range(1, 6):
+                error(f"{building_id}: Invalid unlocked_at_town_hall")
+
+            levels = item.get("levels", [])
+
+            if not levels:
+                error(f"{building_id}: No level records")
+                continue
+
+            level_numbers = [x.get("level") for x in levels]
+
+            if level_numbers != list(range(1, len(levels) + 1)):
+                error(f"{building_id}: Level numbers are missing or unordered")
+
+            for level in levels:
+                number = level.get("level")
+                required_th = level.get("town_hall_required")
+
+                if not isinstance(required_th, int) or required_th not in range(1, 6):
+                    error(f"{building_id} L{number}: Invalid Town Hall requirement")
+                    continue
+
+                if isinstance(unlock, int) and required_th < unlock:
+                    error(f"{building_id} L{number}: Upgrade requires TH below unlock TH")
+
+                if category == "trap":
+                    if "damage" not in level:
+                        error(f"{building_id} L{number}: Missing damage")
+                else:
+                    hp = level.get("hitpoints")
+                    if not isinstance(hp, (int, float)) or hp <= 0:
+                        error(f"{building_id} L{number}: Missing or invalid hitpoints")
+
+            expected_caps = {}
+
+            for th in range(1, 6):
+                available = [
+                    level["level"]
+                    for level in levels
+                    if isinstance(level.get("town_hall_required"), int)
+                    and level["town_hall_required"] <= th
+                ]
+                expected_caps[str(th)] = max(available) if available else None
+
+            actual_caps = item.get("max_level_by_town_hall")
+
+            if actual_caps != expected_caps:
+                error(
+                    f"{building_id}: Cap mapping mismatch. "
+                    f"Expected {expected_caps}, found {actual_caps}"
                 )
 
-        print(
-            f"PASS: {building['name']} "
-            f"({len(building['levels'])} levels)"
-        )
+            if category == "defense":
+                profile = item.get("combat_profile", {})
+                required_fields = [
+                    "range_tiles",
+                    "damage_type",
+                    "targets_ground",
+                    "targets_air"
+                ]
 
-    print("-" * 40)
-    print("All five defensive building records passed.")
+                for field in required_fields:
+                    if profile.get(field) is None:
+                        error(f"{building_id}: Missing combat_profile.{field}")
+
+            print(f"CHECKED: {name} ({len(levels)} levels)")
+
+        except Exception as exc:
+            error(f"{building_id}: Unexpected validation error: {exc}")
+
+    print("\n" + "=" * 55)
+
+    if errors:
+        print(f"VALIDATION FAILED: {len(errors)} issue(s)")
+        return 1
+
+    print(f"SUCCESS: All {len(records)} building records passed.")
+    print("Level records, HP/damage, unlocks, caps and defensive profiles checked.")
+    return 0
 
 
 if __name__ == "__main__":
-    validate()
+    sys.exit(main())

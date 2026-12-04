@@ -24,7 +24,31 @@
       "levels": [
         {
           "level": 1,
-          "damage": 150
+          "damage": 150,
+          "laboratory_level_required": null,
+          "research_cost_elixir": null,
+          "research_time": null
+        },
+        {
+          "level": 2,
+          "damage": 180,
+          "laboratory_level_required": 1,
+          "research_cost_elixir": 50000,
+          "research_time": "2h"
+        },
+        {
+          "level": 3,
+          "damage": 210,
+          "laboratory_level_required": 2,
+          "research_cost_elixir": 100000,
+          "research_time": "4h"
+        },
+        {
+          "level": 4,
+          "damage": 240,
+          "laboratory_level_required": 3,
+          "research_cost_elixir": 200000,
+          "research_time": "6h"
         }
       ],
       "max_level_by_town_hall": {
@@ -32,13 +56,13 @@
         "2": null,
         "3": null,
         "4": null,
-        "5": null
+        "5": 4
       },
       "source_urls": [
         "https://wiki.clashperk.com/spells/lightning-spell",
         "https://cocwiki.com/spells/lightning-spell"
       ],
-      "verification_status": "level_1_data_sourced_max_th5_cap_pending"
+      "verification_status": "community_source_cross_checked_not_in_game_verified"
     }
   ]
 }

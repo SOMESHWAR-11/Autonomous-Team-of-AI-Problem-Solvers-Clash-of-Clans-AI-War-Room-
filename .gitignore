@@ -30,3 +30,7 @@ backend/uploads/enemy_bases/*
 # Temporary files
 *.log
 .DS_Store
+
+# Local data and script backups
+*.bak
+backend/data/game/*backup*.json

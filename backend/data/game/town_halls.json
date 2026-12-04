@@ -15,7 +15,13 @@
         "archer",
         "giant"
       ],
-      "new_spells": []
+      "new_spells": [],
+      "army_camp_count": 1,
+      "army_camp_capacity": 20,
+      "army_capacity": 20,
+      "clan_castle_capacity": 0,
+      "spell_storage_capacity": 0,
+      "verification_status": "community_sources_recorded_pending_field_level_cross_check"
     },
     {
       "town_hall_level": 2,
@@ -29,7 +35,13 @@
         "giant",
         "goblin"
       ],
-      "new_spells": []
+      "new_spells": [],
+      "army_camp_count": 1,
+      "army_camp_capacity": 30,
+      "army_capacity": 30,
+      "clan_castle_capacity": 0,
+      "spell_storage_capacity": 0,
+      "verification_status": "community_sources_recorded_pending_field_level_cross_check"
     },
     {
       "town_hall_level": 3,
@@ -44,7 +56,13 @@
         "goblin",
         "wall_breaker"
       ],
-      "new_spells": []
+      "new_spells": [],
+      "army_camp_count": 2,
+      "army_camp_capacity": 35,
+      "army_capacity": 70,
+      "clan_castle_capacity": 10,
+      "spell_storage_capacity": 0,
+      "verification_status": "community_sources_recorded_pending_field_level_cross_check"
     },
     {
       "town_hall_level": 4,
@@ -60,7 +78,13 @@
         "wall_breaker",
         "balloon"
       ],
-      "new_spells": []
+      "new_spells": [],
+      "army_camp_count": 2,
+      "army_camp_capacity": 40,
+      "army_capacity": 80,
+      "clan_castle_capacity": 15,
+      "spell_storage_capacity": 0,
+      "verification_status": "community_sources_recorded_pending_field_level_cross_check"
     },
     {
       "town_hall_level": 5,
@@ -79,12 +103,23 @@
       ],
       "new_spells": [
         "lightning_spell"
-      ]
+      ],
+      "army_camp_count": 3,
+      "army_camp_capacity": 45,
+      "army_capacity": 135,
+      "clan_castle_capacity": 15,
+      "spell_storage_capacity": 2,
+      "verification_status": "community_sources_recorded_pending_field_level_cross_check"
     }
   ],
   "source_urls": [
     "https://cocwarbase.com/troop-max-levels/",
     "https://www.clash.ninja/guides/max-levels-for-each-th",
     "https://clashofclans.fandom.com/wiki/Spell_Factory"
-  ]
+  ],
+  "capacity_source_urls": [
+    "https://goblinsfarm.com/blog/army-camp-space-by-town-hall.html",
+    "https://goblinsfarm.com/wiki/buildings/spell-factory.html"
+  ],
+  "verification_status": "community_sources_recorded_pending_field_level_cross_check"
 }

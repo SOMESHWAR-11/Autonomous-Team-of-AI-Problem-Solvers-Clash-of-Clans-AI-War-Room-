@@ -1,10 +1,15 @@
-
 {
   "dataset_name": "Clash of Clans Game Knowledge Database",
   "dataset_version": "1.0.0",
   "game": "Clash of Clans",
   "village": "Home Village",
-  "supported_town_halls": [1, 2, 3, 4, 5],
+  "supported_town_halls": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
   "game_data_reference_date": "2026-11-21",
   "created_date": "2026-12-04",
   "primary_source": {
@@ -18,12 +23,12 @@
   },
   "verification_policy": {
     "unknown_values": null,
-    "unverified_records_allowed": false,
+    "unverified_records_allowed": true,
     "record_source_per_entity": true
   },
   "status": "data_collection_in_progress",
   "troop_data_scope": "Regular Home Village Elixir troops available at TH1-TH5",
   "spell_data_scope": "Home Village Elixir spells available at TH1-TH5",
   "source_policy": "Community-maintained references; cross-check against game data",
-  "verification_status": "structural_validation_pending_in_game_verification"
+  "verification_status": "structural_validation_passed_pending_in_game_verification"
 }

@@ -60,7 +60,10 @@
         "https://clashofclans.fandom.com/wiki/Barbarian",
         "https://cocwarbase.com/troop-max-levels/",
         "https://clashofclans.fandom.com/wiki/Troop_Movement_Speed"
-      ]
+      ],
+      "verification_status": "community_references_recorded_pending_field_level_cross_check",
+      "preferred_target": "any",
+      "movement_type": "ground"
     },
     {
       "id": "archer",
@@ -104,7 +107,10 @@
         "https://clashofclans.fandom.com/wiki/Archer",
         "https://cocwarbase.com/troop-max-levels/",
         "https://clashofclans.fandom.com/wiki/Troop_Movement_Speed"
-      ]
+      ],
+      "verification_status": "community_references_recorded_pending_field_level_cross_check",
+      "preferred_target": "any",
+      "movement_type": "ground"
     },
     {
       "id": "giant",
@@ -143,7 +149,9 @@
         "https://clashofclans.fandom.com/wiki/Giant",
         "https://cocwarbase.com/troop-max-levels/",
         "https://clashofclans.fandom.com/wiki/Troop_Movement_Speed"
-      ]
+      ],
+      "verification_status": "community_references_recorded_pending_field_level_cross_check",
+      "movement_type": "ground"
     },
     {
       "id": "goblin",
@@ -188,7 +196,9 @@
         "https://clashofclans.fandom.com/wiki/Goblin",
         "https://cocwarbase.com/troop-max-levels/",
         "https://clashofclans.fandom.com/wiki/Troop_Movement_Speed"
-      ]
+      ],
+      "verification_status": "community_references_recorded_pending_field_level_cross_check",
+      "movement_type": "ground"
     },
     {
       "id": "wall_breaker",
@@ -231,7 +241,9 @@
         "https://wiki.clashperk.com/troops/wall-breaker",
         "https://cocwarbase.com/troop-max-levels/",
         "https://clashofclans.fandom.com/wiki/Troop_Movement_Speed"
-      ]
+      ],
+      "verification_status": "community_references_recorded_pending_field_level_cross_check",
+      "movement_type": "ground"
     },
     {
       "id": "balloon",
@@ -249,7 +261,7 @@
         "1": null,
         "2": null,
         "3": null,
-        "4": 1,
+        "4": 2,
         "5": 2
       },
       "levels": [
@@ -272,7 +284,9 @@
         "https://clashofclans.fandom.com/wiki/Balloon",
         "https://cocwarbase.com/troop-max-levels/",
         "https://clashofclans.fandom.com/wiki/Troop_Movement_Speed"
-      ]
+      ],
+      "verification_status": "community_references_recorded_pending_field_level_cross_check",
+      "movement_type": "air"
     },
     {
       "id": "wizard",
@@ -310,7 +324,10 @@
         "https://clashofclans.fandom.com/wiki/Wizard",
         "https://cocwarbase.com/troop-max-levels/",
         "https://clashofclans.fandom.com/wiki/Troop_Movement_Speed"
-      ]
+      ],
+      "verification_status": "community_references_recorded_pending_field_level_cross_check",
+      "preferred_target": "any",
+      "movement_type": "ground"
     }
   ]
 }
